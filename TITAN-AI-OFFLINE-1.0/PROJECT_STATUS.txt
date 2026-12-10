@@ -1,0 +1,5 @@
+TITAN AI OFFLINE 2.0 source update
+Implemented in source: Arabic UI, GGUF multi-model import/list/select/delete, JNI bridge against llama.cpp C API, bounded context/generation settings, CPU-only ARM64 configuration, background inference executor, pinned llama.cpp setup scripts.
+Not verified: Android Gradle/CMake compilation, APK packaging, device runtime, actual generation on Realme C65.
+Not yet implemented: PDF extraction, OCR/vision, speech, long-term semantic memory, model split-file import.
+Pinned llama.cpp commit: 60caf03 (b13104 nightly).
